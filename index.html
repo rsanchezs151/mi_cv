@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CV - Roberto Carlos Sánchez</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Currículum interactivo de Roberto Carlos Sánchez Sánchez - Líder de proyectos y desarrollador full stack."
+    />
+  </head>
+  <body>
+    <script>
+      (function () {
+        var k = 'cv-theme';
+        var s = localStorage.getItem(k);
+        var theme = (s === 'light' || s === 'dark') ? s : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.classList.add(theme);
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
